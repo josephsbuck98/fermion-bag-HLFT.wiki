@@ -12,11 +12,11 @@ Ensure cmake is installed (cmake --version). If not, run (sudo apt install cmake
 
 
 # Build and Run With Docker
-## Handling with Docker script
+## Running with Docker script
 From project root-><br>
 <br>./scripts/run/docker_run.sh
 <br>
-## Handling without Docker script
+## Running without Docker script
 From project root-><br>
 <br>docker build -f docker/Dockerfile -t main_image .
 <br>docker run --rm main_image
