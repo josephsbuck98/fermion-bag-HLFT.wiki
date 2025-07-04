@@ -24,7 +24,9 @@ From project root-><br>
 ## Running without Docker script
 From project root-><br>
 
+    ```
     docker build -f docker/Dockerfile -t main_image .
     docker run --rm main_image
+    ```
 
 <br>
