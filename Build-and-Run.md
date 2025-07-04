@@ -1,8 +1,8 @@
 Build and run instructions. Make instructions for use with OR without Docker.
 
 # Build and Run Without Docker
-## Build:
-From project root-><br>
+Ensure cmake is installed (cmake --version). If not, run (sudo apt install cmake).
+<br>From project root-><br>
 <br>cd cpp
 <br>mkdir build && cd build
 <br>cmake .. && make
@@ -12,3 +12,7 @@ From project root-><br>
 
 
 # Build and Run With Docker
+From project root-><br>
+<br>docker build -f docker/Dockerfile -t main_image .
+<br>docker run --rm main_image
+<br>
