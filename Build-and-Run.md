@@ -16,7 +16,7 @@ Ensure cmake is installed (cmake --version). If not, run (sudo apt install cmake
 ## Running with Docker script
 From cpp project root-><br>
 
-    ./scripts/run/docker_run.sh
+    ./scripts/run/docker/docker_run.sh
 
 <br>
 
