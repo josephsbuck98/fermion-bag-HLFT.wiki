@@ -1,1 +1,1 @@
-Build and run instructions. May be short and sweet if Docker works correctly.
+Build and run instructions. Make instructions for use with OR without Docker.
