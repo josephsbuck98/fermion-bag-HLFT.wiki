@@ -2,7 +2,7 @@ Build and run instructions. Make instructions for use with OR without Docker.
 
 # Build and Run Without Docker
 ## Build:
-<br>From project root->
+From project root-><br>
 <br>cd cpp
 <br>mkdir build && cd build
 <br>cmake .. && make
