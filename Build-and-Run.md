@@ -4,13 +4,13 @@ Build and run instructions. Make instructions for use with OR without Docker.
 Ensure cmake is installed (cmake --version). If not, run (sudo apt install cmake).
 <br>From project root-><br>
 
-    ```bash
+    bash
     cd cpp
     mkdir build && cd build
     cmake .. && make
     cd ..
     ./scripts/run/sample_run.sh
-    ```
+    
 
 <br>
 
