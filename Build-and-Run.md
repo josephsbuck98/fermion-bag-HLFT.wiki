@@ -3,11 +3,11 @@ Build and run instructions. Make instructions for use with OR without Docker.
 # Build and Run Without Docker
 Ensure cmake is installed (cmake --version). If not, run (sudo apt install cmake).
 <br>From project root-><br>
-<br>cd cpp
+<br>```cd cpp
 <br>mkdir build && cd build
 <br>cmake .. && make
 <br>cd ..
-<br>./scripts/run/sample_run.sh
+<br>./scripts/run/sample_run.sh```
 <br>
 
 
